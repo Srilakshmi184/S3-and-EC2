@@ -58,8 +58,8 @@ Log in using the following method:
 •	Complete the verification process. 
 ## Output
 
- 
-fffffffffffffffffffffffffff
+ <img width="1917" height="1132" alt="image" src="https://github.com/user-attachments/assets/f19d3cc0-bc25-403b-bd51-0ea46d689524" />
+
 
 
 Step 3
@@ -155,7 +155,8 @@ Pending
    ↓
 Running
 
-fffffffffffffffffffff
+<img width="1918" height="1137" alt="image" src="https://github.com/user-attachments/assets/19ff523c-901b-4dbc-99fd-9cf5aed446c6" />
+
  
 ## Connecting to the EC2 Instance
 Step 1
@@ -181,7 +182,8 @@ Output
 
 Hello AWS
 
-fffffffffffffffffffff
+<img width="1902" height="1141" alt="image" src="https://github.com/user-attachments/assets/22e72216-dc0e-4941-9a9c-d1dffffeff1c" />
+
  
 ## Stopping the EC2 Instance
 Step 1
@@ -206,7 +208,8 @@ Stopping
    ↓
 Stopped
 
-fffffffffffffffffffffff
+<img width="1914" height="1132" alt="image" src="https://github.com/user-attachments/assets/b2beb0ab-8e36-4b85-b5a8-d779ba2d77ef" />
+
 
  
 ## Logging Out of AWS
